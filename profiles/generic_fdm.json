@@ -1,0 +1,53 @@
+{
+    "name": "generic_fdm",
+    "description": "Base FDM Printer Profile",
+    "definitionFiles": [
+        "fdmprinter.def.json"
+    ],
+    "settings": {
+        "layer_height": 0.2,
+        "wall_thickness": 0.8,
+        "top_bottom_thickness": 0.8,
+        "infill_sparse_density": 20,
+        "speed_print": 60,
+        "material_print_temperature": 200,
+        "material_bed_temperature": 60,
+        "adhesion_type": "brim",
+        "roofing_layer_count": 0,
+        "top_layers": 3,
+        "bottom_layers": 3,
+        "wall_line_width_x": 0.4,
+        "wall_line_width_0": 0.4,
+        "infill_line_width": 0.4,
+        "skin_line_width": 0.4,
+        "roofing_line_width": 0.4,
+        "skirt_line_width": 0.4,
+        "brim_line_width": 0.4,
+        "raft_base_line_width": 0.8,
+        "raft_interface_line_width": 0.6,
+        "raft_surface_line_width": 0.4,
+        "initial_layer_line_width_factor": 100,
+        "machine_heated_bed": true,
+        "machine_width": 200,
+        "machine_depth": 200,
+        "machine_height": 200,
+        "flooring_layer_count": 0,
+        "paving_layer_count": 0,
+        "paving_line_width": 0.4,
+        "paving_inset": 0.2,
+        "paving_speed_factor": 100,
+        "gradual_infill_step_height": 0
+    },
+    "extruders": [
+        {
+            "definitionFiles": [
+                "fdmextruder.def.json"
+            ],
+            "settings": {
+                "material_diameter": 1.75,
+                "nozzle_size": 0.4,
+                "machine_nozzle_size": 0.4
+            }
+        }
+    ]
+}

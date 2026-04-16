@@ -1,0 +1,51 @@
+{
+  "name": "cura-engine-api",
+  "version": "1.0.0",
+  "description": "A REST API wrapper and Node.js SDK for CuraEngine 3D printing slicer",
+  "main": "sdk/index.js",
+  "bin": {
+    "cura-slice": "./cli/index.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node test/profileManager.test.js",
+    "test:e2e": "node scripts/e2e-test.js",
+    "lint": "eslint src/ sdk/ cli/"
+  },
+  "keywords": [
+    "cura",
+    "curaengine",
+    "3d-printing",
+    "slicer",
+    "gcode",
+    "api",
+    "wrapper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "express-async-errors": "^3.1.1",
+    "multer": "^1.4.5-lts.1",
+    "p-queue": "^7.4.1",
+    "uuid": "^9.0.0",
+    "morgan": "^1.10.0",
+    "cli-progress": "^3.12.0",
+    "commander": "^11.1.0",
+    "axios": "^1.6.5",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.3",
+    "eslint": "^8.57.0",
+    "supertest": "^6.3.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
